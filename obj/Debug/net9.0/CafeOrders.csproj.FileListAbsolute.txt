@@ -1,0 +1,14 @@
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/bin/Debug/net9.0/CafeOrders
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/bin/Debug/net9.0/CafeOrders.deps.json
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/bin/Debug/net9.0/CafeOrders.runtimeconfig.json
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/bin/Debug/net9.0/CafeOrders.dll
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/bin/Debug/net9.0/CafeOrders.pdb
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.GeneratedMSBuildEditorConfig.editorconfig
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.AssemblyInfoInputs.cache
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.AssemblyInfo.cs
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.csproj.CoreCompileInputs.cache
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.dll
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/refint/CafeOrders.dll
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.pdb
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/CafeOrders.genruntimeconfig.cache
+/Users/bogdan/Desktop/c#/CafeOrders/CafeOrders/obj/Debug/net9.0/ref/CafeOrders.dll
